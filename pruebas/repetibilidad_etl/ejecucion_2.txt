@@ -1,0 +1,51 @@
+============================================================
+PROCESO ETL - PAPELERIA NALY
+============================================================
+
+1. EXTRACCION COMPLETADA
+Categorias: 6
+Productos y servicios: 15
+Ventas: 16307
+Resumen diario: 313
+
+2. NORMALIZACION COMPLETADA
+
+3. DEPURACION COMPLETADA
+
+4. INTEGRACION COMPLETADA
+Ventas antes de unir: 16307
+Ventas despues de unir: 16307
+La union no multiplica los registros.
+
+============================================================
+RESUMEN DE CARGA
+============================================================
+    fuente  registros_originales  registros_aceptados  registros_rechazados  registros_modificados
+categorias                     6                    6                     0                      0
+ productos                    15                   15                     0                      0
+    ventas                 16307                16307                     0                      0
+
+REGLAS DE CALIDAD EVALUADAS
+Total de reglas: 39
+Reglas con incumplimientos: 0
+
+RECONCILIACION FINANCIERA
+Ingresos originales: $276,631.35
+Ingresos aceptados: $276,631.35
+Ingresos rechazados: $0.00
+Ingresos integrados: $276,631.35
+Diferencia no explicada: $0.00
+
+LIMITACIONES CONSERVADAS
+Ventas con costo incompleto: 4629
+Los costos desconocidos permanecen nulos.
+Los archivos originales permanecen intactos.
+
+Archivos procesados: C:\Users\AnnLa\Desktop\Papeleria_Naly\Papeleria_Naly\datos_procesados\etl
+Registros rechazados: C:\Users\AnnLa\Desktop\Papeleria_Naly\Papeleria_Naly\datos_procesados\rechazados
+Bitacora de calidad: C:\Users\AnnLa\Desktop\Papeleria_Naly\Papeleria_Naly\datos_procesados\bitacora
+
+============================================================
+PROCESO ETL FINALIZADO CORRECTAMENTE
+============================================================
+

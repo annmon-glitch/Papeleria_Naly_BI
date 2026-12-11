@@ -1,0 +1,1 @@
+﻿id_venta,id_ticket,fecha,hora,id_producto,cantidad,precio_unitario,descuento,costo_unitario,importe_total,costo_total,utilidad_bruta,modalidad_impresion,tamano_papel,hojas_consumidas,costo_papel_total,costo_toner_total,origen_dato,fila_origen,motivo_rechazo

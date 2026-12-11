@@ -1,0 +1,40 @@
+﻿fuente,regla,registros_evaluados,incumplimientos
+categorias,Campos obligatorios nulos,6,0
+categorias,Identificador duplicado,6,0
+productos,Campos obligatorios nulos,15,0
+productos,Identificador duplicado,15,0
+productos,Categoria inexistente,15,0
+productos,Precio negativo,15,0
+productos,Costo negativo,15,0
+productos,Costo con formato invalido,15,0
+productos,Tipo de producto invalido,15,0
+ventas,Campos obligatorios nulos,16307,0
+ventas,Identificador de venta duplicado,16307,0
+ventas,Producto inexistente,16307,0
+ventas,Cantidad no positiva o fraccionaria,16307,0
+ventas,Precio negativo,16307,0
+ventas,Descuento invalido,16307,0
+ventas,Fecha fuera del periodo,16307,0
+ventas,Horario fuera de operacion,16307,0
+ventas,Venta registrada en domingo,16307,0
+ventas,Consumo de papel invalido,16307,0
+ventas,Importe inconsistente,16307,0
+ventas,Costo negativo: costo_unitario,16307,0
+ventas,Costo negativo: costo_total,16307,0
+ventas,Costo negativo: costo_papel_total,16307,0
+ventas,Costo negativo: costo_toner_total,16307,0
+ventas,Formato numerico invalido: cantidad,16307,0
+ventas,Formato numerico invalido: precio_unitario,16307,0
+ventas,Formato numerico invalido: descuento,16307,0
+ventas,Formato numerico invalido: costo_unitario,16307,0
+ventas,Formato numerico invalido: importe_total,16307,0
+ventas,Formato numerico invalido: costo_total,16307,0
+ventas,Formato numerico invalido: utilidad_bruta,16307,0
+ventas,Formato numerico invalido: hojas_consumidas,16307,0
+ventas,Formato numerico invalido: costo_papel_total,16307,0
+ventas,Formato numerico invalido: costo_toner_total,16307,0
+ventas,Costo total inconsistente,16307,0
+ventas,Costos completos parcialmente informados,16307,0
+ventas,Utilidad inconsistente,16307,0
+ventas,Utilidad calculada sin costo completo,16307,0
+ventas,Origen de dato incorrecto,16307,0

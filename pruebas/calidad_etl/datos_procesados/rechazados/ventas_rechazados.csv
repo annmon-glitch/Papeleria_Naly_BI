@@ -1,0 +1,9 @@
+﻿id_venta,id_ticket,fecha,hora,id_producto,cantidad,precio_unitario,descuento,costo_unitario,importe_total,costo_total,utilidad_bruta,modalidad_impresion,tamano_papel,hojas_consumidas,costo_papel_total,costo_toner_total,origen_dato,fila_origen,motivo_rechazo
+PRUEBA_PC01,TICKET_PC01,2025-09-01,09:08:14,P001,1,5.0,0.0,2.0,5.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16309,Identificador de venta duplicado; 
+PRUEBA_PC01,TICKET_PC01,2025-09-01,09:08:14,P001,1,5.0,0.0,2.0,5.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16310,Identificador de venta duplicado; 
+PRUEBA_PC02,TICKET_PC02,2025-09-01,09:08:14,P999,1,5.0,0.0,2.0,5.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16311,Producto inexistente; 
+PRUEBA_PC03,TICKET_PC03,2025-09-01,09:08:14,P001,-5,5.0,0.0,2.0,5.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16312,Cantidad no positiva o fraccionaria; Descuento invalido; Importe inconsistente; Costo total inconsistente; 
+PRUEBA_PC04,,2025-09-01,09:08:14,P001,1,5.0,0.0,2.0,5.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16313,Campos obligatorios nulos; 
+PRUEBA_PC05,TICKET_PC05,2025-09-01,09:08:14,P001,1,5.0,0.0,2.0,99999.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16314,Importe inconsistente; Utilidad inconsistente; 
+PRUEBA_PC06,TICKET_PC06,2025-09-01,23:00:00,P001,1,5.0,0.0,2.0,5.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16315,Horario fuera de operacion; 
+PRUEBA_PC07,TICKET_PC07,2025-09-01,09:08:14,P001,1,-10.0,0.0,2.0,5.0,2.0,3.0,No aplica,No aplica,0,,,Sintetico,16316,Precio negativo; Descuento invalido; Importe inconsistente; 

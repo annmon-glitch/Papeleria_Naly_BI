@@ -1,0 +1,38 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.pgpass
+pgpass.conf
+credentials.json
+secrets.json
+
+# Visual Studio Code
+.vscode/
+
+# Archivos temporales de Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Archivos temporales
+*.tmp
+*.log

@@ -1,0 +1,13 @@
+﻿id_producto,nombre_producto,unidades_vendidas,ingresos,operaciones
+P008,Hoja blanca carta,16099,16099.0,1548
+P009,Hoja de color,9162,9162.0,853
+P012,Hoja blanca oficio,8902,8902.0,838
+P001,Lápiz,2460,12300.0,1459
+P002,Lapicero,2443,24430.0,1531
+P006,Goma,1702,5106.0,1046
+P007,Sacapuntas,1347,6735.0,834
+P005,Pegamento,1274,19110.0,799
+P003,Marcador,1266,18990.0,737
+P010,Carpeta,1019,15285.0,655
+P004,Tijeras,766,22980.0,440
+P011,Portafolio de plástico,693,31185.0,427

@@ -1,0 +1,8 @@
+﻿prueba,descripcion,regla_esperada,rechazos_esperados,rechazos_obtenidos,motivos_detectados,resultado
+PC01,Identificador duplicado,Identificador de venta duplicado,2,2,Identificador de venta duplicado; ,APROBADA
+PC02,Producto inexistente,Producto inexistente,1,1,Producto inexistente; ,APROBADA
+PC03,Cantidad negativa,Cantidad no positiva o fraccionaria,1,1,Cantidad no positiva o fraccionaria; Descuento invalido; Importe inconsistente; Costo total inconsistente; ,APROBADA
+PC04,Campo obligatorio vacio,Campos obligatorios nulos,1,1,Campos obligatorios nulos; ,APROBADA
+PC05,Importe incorrecto,Importe inconsistente,1,1,Importe inconsistente; Utilidad inconsistente; ,APROBADA
+PC06,Horario fuera de operacion,Horario fuera de operacion,1,1,Horario fuera de operacion; ,APROBADA
+PC07,Precio negativo,Precio negativo,1,1,Precio negativo; Descuento invalido; Importe inconsistente; ,APROBADA

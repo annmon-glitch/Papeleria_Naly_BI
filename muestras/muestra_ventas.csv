@@ -1,0 +1,11 @@
+﻿id_venta,id_ticket,fecha,hora,id_producto,cantidad,precio_unitario,descuento,costo_unitario,importe_total,costo_total,utilidad_bruta,modalidad_impresion,hojas_consumidas,origen_dato
+V0000052,T000035,2025-09-01,08:06:32,P006,1,3.0,0.0,1.5,3.0,1.5,1.5,No aplica,0,Sintetico
+V0000076,T000059,2025-09-01,08:11:46,S001,36,0.5,0.0,0.155,18.0,5.58,12.42,Doble cara,18,Sintetico
+V0000026,T000016,2025-09-01,08:22:53,P002,1,10.0,0.0,5.0,10.0,5.0,5.0,No aplica,0,Sintetico
+V0000021,T000012,2025-09-01,08:24:35,P007,1,5.0,0.0,2.5,5.0,2.5,2.5,No aplica,0,Sintetico
+V0000048,T000032,2025-09-01,08:42:52,P006,4,3.0,0.0,1.5,12.0,6.0,6.0,No aplica,0,Sintetico
+V0000049,T000033,2025-09-01,08:54:36,P005,1,15.0,0.0,8.0,15.0,8.0,7.0,No aplica,0,Sintetico
+V0000050,T000033,2025-09-01,08:54:36,P002,1,10.0,0.0,5.0,10.0,5.0,5.0,No aplica,0,Sintetico
+V0000044,T000028,2025-09-01,08:55:43,P001,1,5.0,0.0,2.0,5.0,2.0,3.0,No aplica,0,Sintetico
+V0000055,T000038,2025-09-01,09:11:06,S006,10,3.0,0.0,0.875,30.0,8.75,21.25,Doble cara,5,Sintetico
+V0000070,T000053,2025-09-01,09:21:40,S001,4,1.0,0.0,0.23,4.0,0.92,3.08,Una cara,4,Sintetico

@@ -1,0 +1,11 @@
+﻿id_producto,id_categoria,nombre_producto,tipo,unidad_medida,precio_base,costo_unitario,control_inventario
+P001,CAT01,Lápiz,Producto,Pieza,5,2.0,True
+P002,CAT01,Lapicero,Producto,Pieza,10,5.0,True
+P003,CAT01,Marcador,Producto,Pieza,15,8.0,True
+P004,CAT02,Tijeras,Producto,Pieza,30,18.0,True
+P005,CAT02,Pegamento,Producto,Pieza,15,8.0,True
+P006,CAT02,Goma,Producto,Pieza,3,1.5,True
+P007,CAT02,Sacapuntas,Producto,Pieza,5,2.5,True
+P008,CAT03,Hoja blanca,Producto,Hoja,1,0.15,True
+P009,CAT03,Hoja de color,Producto,Hoja,2,0.5,True
+P010,CAT06,Carpeta,Producto,Pieza,15,8.0,True
