@@ -1,0 +1,10 @@
+id_prueba,kpi,tipo_prueba,esperado,obtenido,diferencia,estado
+T01,KPI01 - Ingresos por categoria,Muestra manual (Sep 2025 - Papel),3756.00,3756.00,0.00,APROBADA
+T02,KPI02 - Unidades vendidas,Muestra manual (Oct 2025 - P008),1495,1495,0,APROBADA
+T03,KPI03 - Ingreso promedio diario,Muestra manual (Sep 2025: 31347.80 / 26 dias),1205.68,1205.68,0.00,APROBADA
+T04,KPI04 - Participacion ingresos,Suma participaciones Productos + Servicios,100.00,100.00,0.00,APROBADA
+T05,KPI05 - Operaciones por servicio,Muestra manual (Conteo S001 Ago 2026),488,488,0,APROBADA
+T06,KPI06 - Consumo papel blanco,Muestra manual (Hojas Carta Sep 2025),12155,12155,0,APROBADA
+CL01,KPI01 (Caso Limite 1),Ausencia de datos (categoria inexistente),Sin datos,Sin datos,0,APROBADA
+CL02,KPI03 y KPI04 (Caso Limite 2),Denominador cero (dias no operativos),No calculable,No calculable,0,APROBADA
+CL03,KPI06 (Caso Limite 3),Filtros combinados (Ago 2026 + Oficio + Copiado),232 ops / 11312 hojas,232 ops / 11312 hojas,0 ops / 0 hojas,APROBADA
